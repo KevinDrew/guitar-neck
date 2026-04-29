@@ -20,7 +20,75 @@
 }
 
 body {
-  background: var(--background);
+  background: #ccc;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.c,.hn-0,.hn-12,.hn-24 {
+  background-color: black;
+  color: white;
+} /* 0 */
+.cs,.hn-1,.hn-13,.hn-25 {
+  /* background-color: brown; */
+  background-color: #92400e;
+  color: white;
+} /* 1 */
+.d, .hn-2,.hn-14,.hn-26 {
+  /* background-color: red; */
+  background-color: #DC2626;
+  color: white;
+} /* 2 */
+.ds, .hn-3,.hn-15,.hn-27 {
+  /* background-color: orange; */
+  background-color: #f97316;
+  color:;
+} /* 3 */
+.e, .hn-4,.hn-16,.hn-28 {
+  /* background-color: yellow; */
+  background-color: #FACC15;
+  color:;
+} /* 4 */
+.f, .hn-5,.hn-17,.hn-29 {
+  /* background-color: chartreuse; */
+  background-color: #16A34A;
+  color:;
+} /* 5 */
+.fs, .hn-6,.hn-18,.hn-30 {
+  /* background-color: blue; */
+  background-color: #2563EB;
+  color: white;
+} /* 6 */
+.g, .hn-7,.hn-19,.hn-31 {
+  /* background-color: purple; */
+  background-color: #9333EA;
+  color: white;
+} /* 7 */
+.gs, .hn-8,.hn-20,.hn-32 {
+  /* background-color: grey; */
+  background-color: #6B7280;
+  color: white;
+} /* 8 */
+.a, .hn-9,.hn-21,.hn-33 {
+  background-color: white;
+  border-width: 2px;
+  border-color: #000;
+} /* 9 */
+.as, .hn-10,.hn-22,.hn-34 {
+  background-color: hotpink;
+} /* 10 */
+.b, .hn-11,.hn-23,.hn-35 {
+  background-color: aqua;
+} /* 11 */
+
+.fret {
+  text-align: end;
+}
+
+.off {
+  background-color: inherit !important;
+}
+
+.border-gray-400 {
+    border-color: var(--color-gray-400);
 }
